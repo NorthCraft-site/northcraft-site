@@ -1,0 +1,1 @@
+function toggleMenu(){const n=document.querySelector('.nav');const d=window.getComputedStyle(n).display;n.style.display=(d==='none')?'inline-flex':'none';}

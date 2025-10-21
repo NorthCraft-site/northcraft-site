@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>North Craft — Yeni bir macera başlıyor.</title>
+  <meta name="description" content="North Craft — cold-climate headwear & outerwear.">
+  <link rel="icon" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../styles.css"/>
+  <script defer src="../scripts.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container row between center">
+      <a class="brand" href="#"><img src="../assets/logo.png" alt="North Craft Logo"/><span>North Craft</span></a>
+      <nav class="nav">
+        <a href="#urunler">Ürünler</a>
+        <a href="#hikaye">Hikaye</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#b2b" class="btn btn-sm">B2B</a>
+        <a href="../en/">EN</a><a href="../tr/">TR</a><a href="../ru/">RU</a>
+      </nav>
+      <button class="menu-toggle" aria-label="menu" onclick="toggleMenu()">☰</button>
+    </div>
+  </header>
+
+  <section class="hero"><div class="container">
+    <h1>Yeni bir macera başlıyor.</h1>
+    <p class="lead">Türkiye’nin en kuzeyinden; soğuk iklimlere uygun dayanıklı, sade ve güçlü ürünler.</p>
+    <div class="cta">
+      <a class="btn" href="#urunler">Koleksiyonu Keşfet</a>
+      <a class="btn btn-ghost" href="#b2b">Toptan & İhale</a>
+    </div>
+  </div></section>
+
+  <section id="urunler" class="products"><div class="container">
+    <div class="section-head"><h2>Öne Çıkan Ürünler</h2><a class="link" href="#">Tümünü Gör →</a></div>
+    <div class="grid">
+      <article class="card"><div class="card-img aspect"><img src="../assets/placeholder-1.jpg" alt="Safari Hat NC301"/></div>
+        <div class="card-body"><h3>Safari Hat NC301</h3><p>Water-repellent, breathable, UPF.</p>
+          <div class="card-cta"><a class="btn btn-sm" href="product-nc301.html">İncele</a><a class="btn btn-sm btn-ghost" href="#b2b">Teklif Al</a></div>
+        </div></article>
+    </div>
+  </div></section>
+
+  <section id="lookbook" class="lookbook"><div class="container"><h2>Lookbook 2025</h2>
+    <div class="grid grid-4">
+      <img src="../assets/look-1.jpg" alt="Look 1"/><img src="../assets/look-2.jpg" alt="Look 2"/><img src="../assets/look-3.jpg" alt="Look 3"/><img src="../assets/look-4.jpg" alt="Look 4"/>
+    </div></div>
+  </section>
+
+  <section id="b2b" class="b2b"><div class="container">
+    <h2>B2B / Teklif Formu</h2>
+    <p>Perakende, toptan ve kamu projeleri için özel üretim yapıyoruz.</p>
+    <form class="form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="f81c4b38-3955-46da-a9a5-d3e26303a2fa">
+      <input type="hidden" name="from_name" value="North Craft Website (B2B)">
+      <input type="hidden" name="subject" value="B2B Lead — North Craft">
+      <input type="hidden" name="redirect" value="https://www.northcraft.com.tr/tr/tesekkurler.html">
+      <input type="checkbox" name="botcheck" class="small" style="display:none;">
+      <div class="row gap">
+        <label class="field"><span>Ad Soyad</span><input type="text" name="name" required placeholder="Adınız Soyadınız"></label>
+        <label class="field"><span>E-posta</span><input type="email" name="email" required placeholder="info@company.com"></label>
+      </div>
+      <div class="row gap">
+        <label class="field"><span>Firma</span><input type="text" name="company" placeholder="Company"></label>
+        <label class="field"><span>Talep</span>
+          <select name="request">
+            <option>Perakende tedarik</option>
+            <option>Toptan sipariş</option>
+            <option>Özel üretim (ODM/OEM)</option>
+            <option>Kamu/ihale projesi</option>
+          </select></label>
+      </div>
+      <label class="field"><span>Mesaj</span><textarea name="message" rows="4" placeholder="Talebinizi kısaca anlatın..."></textarea></label>
+      <button class="btn" type="submit">Gönder</button>
+    </form>
+    <p class="small">info@northcraft.com.tr • +90 368 284 72 73 • Sinop Organize Sanayi Bölgesi 2.Cadde No:12/1 Merkez - Sinop</p>
+  </div></section>
+
+  <footer class="site-footer"><div class="container grid">
+    <div><h3>North Craft</h3><p>Türkiye’nin en kuzeyi — Sinop</p><p>Outdoor ruhu, sade ve güçlü.</p></div>
+    <div><h4>Bağlantılar</h4><ul class="list"><li><a href="#urunler">Ürünler</a></li><li><a href="#hikaye">Hikaye</a></li><li><a href="#b2b">B2B</a></li><li><a href="#lookbook">Lookbook</a></li></ul></div>
+    <div><h4>İletişim</h4><ul class="list"><li><a href="mailto:info@northcraft.com.tr">info@northcraft.com.tr</a></li><li>+90 368 284 72 73</li><li>Sinop Organize Sanayi Bölgesi 2.Cadde No:12/1 Merkez - Sinop</li></ul></div>
+  </div><div class="container footnote">© <span id="year"></span> North Craft. All rights reserved.</div></footer>
+</body></html>
